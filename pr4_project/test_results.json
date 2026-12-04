@@ -1,0 +1,302 @@
+[
+  {
+    "program": "AllTests",
+    "input": "",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "Java algorithm checks: 212110 OK\n",
+    "stderr": ""
+  },
+  {
+    "program": "recursion.Task4DigitSumCount",
+    "input": "2 3\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "3\n",
+    "stderr": ""
+  },
+  {
+    "program": "recursion.Task5DigitSum",
+    "input": "12345\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "15\n",
+    "stderr": ""
+  },
+  {
+    "program": "recursion.Task6Primality",
+    "input": "97\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "YES\n",
+    "stderr": ""
+  },
+  {
+    "program": "recursion.Task6Primality",
+    "input": "100\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "NO\n",
+    "stderr": ""
+  },
+  {
+    "program": "recursion.Task6Primality",
+    "input": "1\n",
+    "args": [],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Ошибка ввода: По условию n должно быть больше 1\n"
+  },
+  {
+    "program": "exceptions.Task1Division",
+    "input": "",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "Attempted division by zero\nПосле обработки программа продолжается\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task1Division",
+    "input": "",
+    "args": [
+      "raw-int"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Exception in thread \"main\" java.lang.ArithmeticException: / by zero\n\tat pr4.exceptions.Task1Division.exceptionDemoRaw(Task1Division.java:5)\n\tat pr4.exceptions.Task1Division.main(Task1Division.java:19)\n"
+  },
+  {
+    "program": "exceptions.Task1Division",
+    "input": "",
+    "args": [
+      "raw-double"
+    ],
+    "exit_code": 0,
+    "stdout": "Infinity\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task2InputExceptions",
+    "input": "Qwerty\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "NumberFormatException: требуется целое число\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task2InputExceptions",
+    "input": "Qwerty\n",
+    "args": [
+      "raw"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Exception in thread \"main\" java.lang.NumberFormatException: For input string: \"Qwerty\"\n\tat java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)\n\tat java.base/java.lang.Integer.parseInt(Integer.java:565)\n\tat java.base/java.lang.Integer.parseInt(Integer.java:662)\n\tat pr4.exceptions.Task2InputExceptions.calculate(Task2InputExceptions.java:7)\n\tat pr4.exceptions.Task2InputExceptions.main(Task2InputExceptions.java:15)\n"
+  },
+  {
+    "program": "exceptions.Task3CatchOrder",
+    "input": "Qwerty\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "Частный обработчик: NumberFormatException\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task4Finally",
+    "input": "Qwerty\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "NumberFormatException: требуется целое число\nfinally: завершение попытки ввода\nПосле try-catch-finally\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task2InputExceptions",
+    "input": "0\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "ArithmeticException: деление на ноль\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task2InputExceptions",
+    "input": "0\n",
+    "args": [
+      "raw"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Exception in thread \"main\" java.lang.ArithmeticException: / by zero\n\tat pr4.exceptions.Task2InputExceptions.calculate(Task2InputExceptions.java:8)\n\tat pr4.exceptions.Task2InputExceptions.main(Task2InputExceptions.java:15)\n"
+  },
+  {
+    "program": "exceptions.Task3CatchOrder",
+    "input": "0\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "Частный обработчик: ArithmeticException\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task4Finally",
+    "input": "0\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "ArithmeticException: деление на ноль\nfinally: завершение попытки ввода\nПосле try-catch-finally\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task2InputExceptions",
+    "input": "1.2\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "NumberFormatException: требуется целое число\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task2InputExceptions",
+    "input": "1.2\n",
+    "args": [
+      "raw"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Exception in thread \"main\" java.lang.NumberFormatException: For input string: \"1.2\"\n\tat java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)\n\tat java.base/java.lang.Integer.parseInt(Integer.java:565)\n\tat java.base/java.lang.Integer.parseInt(Integer.java:662)\n\tat pr4.exceptions.Task2InputExceptions.calculate(Task2InputExceptions.java:7)\n\tat pr4.exceptions.Task2InputExceptions.main(Task2InputExceptions.java:15)\n"
+  },
+  {
+    "program": "exceptions.Task3CatchOrder",
+    "input": "1.2\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "Частный обработчик: NumberFormatException\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task4Finally",
+    "input": "1.2\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "NumberFormatException: требуется целое число\nfinally: завершение попытки ввода\nПосле try-catch-finally\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task2InputExceptions",
+    "input": "1\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "2\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task2InputExceptions",
+    "input": "1\n",
+    "args": [
+      "raw"
+    ],
+    "exit_code": 0,
+    "stdout": "2\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task3CatchOrder",
+    "input": "1\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "2\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task4Finally",
+    "input": "1\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "2\nfinally: завершение попытки ввода\nПосле try-catch-finally\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task3CatchOrder",
+    "input": "",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "Общий обработчик: NoSuchElementException\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task5ThrowInside",
+    "input": "",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "Перехвачено внутри: null key in getDetails\ndata for student\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task5ThrowInside",
+    "input": "",
+    "args": [
+      "raw"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Exception in thread \"main\" java.lang.NullPointerException: null key in getDetails\n\tat pr4.exceptions.Task5ThrowInside.getDetailsRaw(Task5ThrowInside.java:17)\n\tat pr4.exceptions.Task5ThrowInside.main(Task5ThrowInside.java:25)\n"
+  },
+  {
+    "program": "exceptions.Task6CallerHandles",
+    "input": "",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "data for student\nОбработка вызывающим методом: null key in getDetails\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task6CallerHandles",
+    "input": "",
+    "args": [
+      "raw"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Exception in thread \"main\" java.lang.NullPointerException: null key in getDetails\n\tat pr4.exceptions.Task6CallerHandles.getDetails(Task6CallerHandles.java:6)\n\tat pr4.exceptions.Task6CallerHandles.printMessageRaw(Task6CallerHandles.java:20)\n\tat pr4.exceptions.Task6CallerHandles.main(Task6CallerHandles.java:26)\n"
+  },
+  {
+    "program": "exceptions.Task7Rethrow",
+    "input": "student\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "data for student\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task7Rethrow",
+    "input": "\n",
+    "args": [],
+    "exit_code": 1,
+    "stdout": "printDetails: исключение передано выше\n",
+    "stderr": "Exception in thread \"main\" pr4.exceptions.EmptyKeyException: Ключ не должен быть пустым\n\tat pr4.exceptions.Task7Rethrow.getDetails(Task7Rethrow.java:21)\n\tat pr4.exceptions.Task7Rethrow.printDetails(Task7Rethrow.java:12)\n\tat pr4.exceptions.Task7Rethrow.getKey(Task7Rethrow.java:7)\n\tat pr4.exceptions.Task7Rethrow.main(Task7Rethrow.java:27)\n"
+  },
+  {
+    "program": "exceptions.Task8Retry",
+    "input": "\n\nstudent\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "printDetails: исключение передано выше\nОшибка: Ключ не должен быть пустым\nПовторите ввод:\nprintDetails: исключение передано выше\nОшибка: Ключ не должен быть пустым\nПовторите ввод:\ndata for student\nКлюч принят\n",
+    "stderr": ""
+  },
+  {
+    "program": "exceptions.Task8Retry",
+    "input": "\n",
+    "args": [],
+    "exit_code": 0,
+    "stdout": "printDetails: исключение передано выше\nОшибка: Ключ не должен быть пустым\nПовторите ввод:\nВвод завершён без корректного ключа\n",
+    "stderr": ""
+  },
+  {
+    "program": "BadCatchOrder",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "/var/folders/np/604vyz011fz_sg38vvd_wxxh0000gn/T/tmpng682ezr/BadCatchOrder.java:7: error: exception NumberFormatException has already been caught\n        } catch (NumberFormatException ex) {\n          ^\n1 error\n"
+  },
+  {
+    "program": "MissingThrows",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "/var/folders/np/604vyz011fz_sg38vvd_wxxh0000gn/T/tmpbbhpmqk0/MissingThrows.java:3: error: unreported exception Exception; must be caught or declared to be thrown\n        throw new Exception(\"Key set to empty string\");\n        ^\n1 error\n"
+  }
+]

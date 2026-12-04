@@ -1,0 +1,9 @@
+public class MissingThrows {
+    private static void getDetails() {
+        throw new Exception("Key set to empty string");
+    }
+
+    public static void main(String[] args) {
+        getDetails();
+    }
+}

@@ -1,0 +1,11 @@
+public class BadCatchOrder {
+    public static void main(String[] args) {
+        try {
+            System.out.println(Integer.parseInt("Qwerty"));
+        } catch (Exception ex) {
+            System.out.println("Общий обработчик");
+        } catch (NumberFormatException ex) {
+            System.out.println("Недостижимый обработчик");
+        }
+    }
+}
